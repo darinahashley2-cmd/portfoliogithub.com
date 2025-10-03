@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Darina Hashley - Développeuse Front-End</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Darina Hashley</div>
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="hero-container">
+            <div class="hero-text">
+                <h1>Darina Hashley</h1>
+                <h2>Développeuse Front-End</h2>
+                <p>Étudiante en 2ème année de Génie Informatique à l'IUT de Douala. Passionnée par le développement web et les nouvelles technologies.</p>
+                <a href="#projets" class="btn">Voir mes projets</a>
+            </div>
+            <div class="hero-image">
+                <img src="profil.jpg" alt="Darina Hashley" class="profile-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="apropos" class="about">
+        <h2 class="section-title">À propos de moi</h2>
+        <div class="about-container">
+            <div class="about-text">
+                <p>Je m'appelle Darina Hashley, j'ai 18 ans et je suis étudiante en deuxième année de Génie Informatique à l'Institut Universitaire de Technologie de Douala.</p>
+                <p>Passionnée par le développement web depuis mon adolescence, j'ai commencé à apprendre le HTML et CSS par moi-même avant de poursuivre des études formelles en informatique. Mon objectif est de devenir une développeuse full-stack accomplie.</p>
+                <p>En dehors de mes études, j'aime participer à des conferences sur le web et le developpement personnel, contribuer à des projets open source et explorer de nouvelles technologies. Je suis toujours à la recherche de nouveaux défis pour améliorer mes compétences.</p>
+            </div>
+            <div class="skills">
+                <h3>Mes compétences</h3>
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>HTML/CSS</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-level" style="width: 90%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>JavaScript</span>
+                        <span>65%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-level" style="width: 75%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>Python</span>
+                        <span>50%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-level" style="width: 60%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>SQL</span>
+                        <span>45%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-level" style="width: 65%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projets">
+        <h2 class="section-title">Mes Projets</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <img src="IMG/site-ecole.png" alt="Projet 1" class="project-img">
+                <div class="project-info">
+                    <h3>Site E-commerce</h3>
+                    <p>Un site e-commerce responsive développé avec HTML, CSS et JavaScript.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                    </div>
+                    <a href="CSS/Ecole.html" target="_blank" class="btn">Voir le projet</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Projet 2" class="project-img">
+                <div class="project-info">
+                    <h3>Application Météo</h3>
+                    <p>Application météo utilisant une API pour afficher les prévisions en temps réel.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">API</span>
+                        <span class="tech-tag">CSS</span>
+                    </div>
+                    <a href="#" class="btn">Voir le projet</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1557821552-17105176677c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1332&q=80" alt="Projet 3" class="project-img">
+                <div class="project-info">
+                    <h3>Gestionnaire de Tâches</h3>
+                    <p>Application web pour gérer vos tâches quotidiennes avec fonctionnalités de tri et filtrage.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">LocalStorage</span>
+                        <span class="tech-tag">CSS</span>
+                    </div>
+                    <a href="#" class="btn">Voir le projet</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Contactez-moi</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div>
+                        <h3>Adresse</h3>
+                        <p>Douala, Cameroun</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div>
+                        <h3>Téléphone</h3>
+                        <p>+237 676 78 84 33</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div>
+                        <h3>Email</h3>
+                        <p>darinahashley2@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nom</label>
+                        <input type="text" id="name" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Sujet</label>
+                        <input type="text" id="subject" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" class="form-control" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Envoyer le message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="social-links">
+            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+        </div>
+        <p class="copyright">&copy; 2023 Darina Hashley. Tous droits réservés.</p>
+    </footer>
+
+    <script>
+        // Menu mobile
+        const menuBtn = document.querySelector('.menu-btn');
+        const navLinks = document.querySelector('.nav-links');
+
+        menuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        // Fermer le menu en cliquant sur un lien
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // Animation de la barre de compétences au défilement
+        const skillBars = document.querySelectorAll('.skill-level');
+        
+      // function animateSkillBars() {
+          //  skillBars.forEach(skillBar => {
+              //  const width = skill 
+        function animateSkillBars() {
+            skillBars.forEach(skillBar => {
+                const width = skillBar.style.width;
+                skillBar.style.width = '0';
+                
+                setTimeout(() => {
+                    skillBar.style.transition = 'width 1.5s ease-in-out';
+                    skillBar.style.width = width;
+                }, 500);
+            });
+        }
+
+        // Observer pour déclencher l'animation des compétences
+        const aboutSection = document.querySelector('.about');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateSkillBars();
+                    observer.unobserve(aboutSection);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        observer.observe(aboutSection);
+
+        // Gestion du formulaire de contact
+        const contactForm = document.getElementById('contactForm');
+        
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Récupération des valeurs du formulaire
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+            
+            // Simulation d'envoi (normalement, vous enverriez ces données à un serveur)
+            console.log('Formulaire soumis:', { name, email, subject, message });
+            
+            // Affichage d'un message de confirmation
+            alert('Merci pour votre message, ' + name + '! Je vous répondrai dès que possible.');
+            
+            // Réinitialisation du formulaire
+            contactForm.reset();
+        });
+    </script>
+</body>
+</html>
